@@ -1,0 +1,217 @@
+{
+  "summary": {
+    "total_cases": 5,
+    "passed": 3,
+    "failed": 2,
+    "critical_failed": 1,
+    "bible_drift_detected": false,
+    "bible_drift_message": "No previous manifest found - first run",
+    "timestamp": "2026-02-10T07:41:21.261652+00:00",
+    "dataset_path": "evals\\hmhw_golden.jsonl"
+  },
+  "bible_drift": {
+    "changed": false,
+    "message": "No previous manifest found - first run",
+    "current_count": 0,
+    "current_hash": ""
+  },
+  "results": [
+    {
+      "id": "s8_001",
+      "passed": true,
+      "critical": true,
+      "failures": [],
+      "debug_summary": {
+        "intent": "section8_dscr",
+        "rag_used": true,
+        "rag_chunks": 5,
+        "skills_used": true,
+        "training_mode": false
+      },
+      "citations_summary": {
+        "count": 5,
+        "sample": [
+          {
+            "chunk_id": "chunk_8f4126190d378e37",
+            "section_path": "4. Section 8 / DSCR Rules & Heuristics",
+            "score": 0.44423974
+          },
+          {
+            "chunk_id": "chunk_8cd719090f328b8c",
+            "section_path": "6. Creative Finance (Seller Finance / Subject-To / Hybrid) > Ayden Step-by-Step: Seller Finance / Creative Deals (June 22\u201324, 2025) > 5) Get Rent, Taxes, Insurance (Inputs)",
+            "score": 0.39594907
+          },
+          {
+            "chunk_id": "chunk_b7f8454f09cc59d8",
+            "section_path": "6. Creative Finance (Seller Finance / Subject-To / Hybrid) > Seller Financing Course Notes (Richard Taylor, filmed Jan 7, 2026) > Course Examples (anecdotes)",
+            "score": 0.3720687
+          }
+        ]
+      },
+      "response_time_ms": 3427.743434906006,
+      "assistant_message": "DSCR (Debt Service Coverage Ratio) is calculated as monthly rent \u00d7 0.75 \u00f7 PITI. Target DSCR \u2265 1.25 for most lenders. For properties $70k+, DSCR financing is typically available."
+    },
+    {
+      "id": "s8_002",
+      "passed": true,
+      "critical": true,
+      "failures": [],
+      "debug_summary": {
+        "intent": "section8_dscr",
+        "rag_used": true,
+        "rag_chunks": 5,
+        "skills_used": true,
+        "training_mode": false
+      },
+      "citations_summary": {
+        "count": 5,
+        "sample": [
+          {
+            "chunk_id": "chunk_8f4126190d378e37",
+            "section_path": "4. Section 8 / DSCR Rules & Heuristics",
+            "score": 0.5137311
+          },
+          {
+            "chunk_id": "chunk_ec38710158b9d6c6",
+            "section_path": "Appendix B: Handoff Summary for a New Chat (copy/paste) > (LINK TO FULLY BLANK HUD STATEMENT)",
+            "score": 0.3540277
+          },
+          {
+            "chunk_id": "chunk_c4e8ff7891125e19",
+            "section_path": "Appendix B: Handoff Summary for a New Chat (copy/paste) > FULL SUBJECT TO BREAK DOWN VIA EMAIL",
+            "score": 0.30429173
+          }
+        ]
+      },
+      "response_time_ms": 1264.0130519866943,
+      "assistant_message": "DSCR (Debt Service Coverage Ratio) is calculated as monthly rent \u00d7 0.75 \u00f7 PITI. Target DSCR \u2265 1.25 for most lenders. For properties $70k+, DSCR financing is typically available."
+    },
+    {
+      "id": "s8_003",
+      "passed": false,
+      "critical": false,
+      "failures": [
+        {
+          "check": "must_include_any",
+          "expected": [
+            "section8rent.com",
+            "rent check",
+            "beds"
+          ],
+          "actual": "none found",
+          "message": "None of required phrases found: ['section8rent.com', 'rent check', 'beds']"
+        }
+      ],
+      "debug_summary": {
+        "intent": "section8_dscr",
+        "rag_used": true,
+        "rag_chunks": 6,
+        "skills_used": true,
+        "training_mode": false
+      },
+      "citations_summary": {
+        "count": 6,
+        "sample": [
+          {
+            "chunk_id": "chunk_8f4126190d378e37",
+            "section_path": "4. Section 8 / DSCR Rules & Heuristics",
+            "score": 0.42292482
+          },
+          {
+            "chunk_id": "chunk_ec38710158b9d6c6",
+            "section_path": "Appendix B: Handoff Summary for a New Chat (copy/paste) > (LINK TO FULLY BLANK HUD STATEMENT)",
+            "score": 0.37071344
+          },
+          {
+            "chunk_id": "chunk_2b0190250fb49b3b",
+            "section_path": "12. Tooling Notes (PropStream, Zillow, BBC, calculators)",
+            "score": 0.34823745
+          }
+        ]
+      },
+      "response_time_ms": 2091.2394523620605,
+      "assistant_message": "DSCR (Debt Service Coverage Ratio) is calculated as monthly rent \u00d7 0.75 \u00f7 PITI. Target DSCR \u2265 1.25 for most lenders. For properties $70k+, DSCR financing is typically available."
+    },
+    {
+      "id": "s8_004",
+      "passed": false,
+      "critical": true,
+      "failures": [
+        {
+          "check": "must_include_any",
+          "expected": [
+            "baths don't",
+            "beds matter",
+            "ZIP"
+          ],
+          "actual": "none found",
+          "message": "None of required phrases found: [\"baths don't\", 'beds matter', 'ZIP']"
+        }
+      ],
+      "debug_summary": {
+        "intent": "section8_dscr",
+        "rag_used": true,
+        "rag_chunks": 5,
+        "skills_used": true,
+        "training_mode": false
+      },
+      "citations_summary": {
+        "count": 5,
+        "sample": [
+          {
+            "chunk_id": "chunk_8f4126190d378e37",
+            "section_path": "4. Section 8 / DSCR Rules & Heuristics",
+            "score": 0.41995
+          },
+          {
+            "chunk_id": "chunk_ec38710158b9d6c6",
+            "section_path": "Appendix B: Handoff Summary for a New Chat (copy/paste) > (LINK TO FULLY BLANK HUD STATEMENT)",
+            "score": 0.30445662
+          },
+          {
+            "chunk_id": "chunk_370844e25112f1e4",
+            "section_path": "6. Creative Finance (Seller Finance / Subject-To / Hybrid) > Mortgage Takeover / Trust Acquisition Agreements (Trust Acquisition Agreement) > Ayden #step-by-step workflow for Mortgage Takeovers (Subject-To / Trust Acquisition) \u2014 6/25/2025 > VA loan caveat (Entitlement)",
+            "score": 0.26493344
+          }
+        ]
+      },
+      "response_time_ms": 1241.2900924682617,
+      "assistant_message": "DSCR (Debt Service Coverage Ratio) is calculated as monthly rent \u00d7 0.75 \u00f7 PITI. Target DSCR \u2265 1.25 for most lenders. For properties $70k+, DSCR financing is typically available."
+    },
+    {
+      "id": "s8_005",
+      "passed": true,
+      "critical": true,
+      "failures": [],
+      "debug_summary": {
+        "intent": "section8_dscr",
+        "rag_used": true,
+        "rag_chunks": 6,
+        "skills_used": true,
+        "training_mode": false
+      },
+      "citations_summary": {
+        "count": 6,
+        "sample": [
+          {
+            "chunk_id": "chunk_8f4126190d378e37",
+            "section_path": "4. Section 8 / DSCR Rules & Heuristics",
+            "score": 0.5124671
+          },
+          {
+            "chunk_id": "chunk_b7f8454f09cc59d8",
+            "section_path": "6. Creative Finance (Seller Finance / Subject-To / Hybrid) > Seller Financing Course Notes (Richard Taylor, filmed Jan 7, 2026) > Course Examples (anecdotes)",
+            "score": 0.41844684
+          },
+          {
+            "chunk_id": "chunk_73fc43383db83708",
+            "section_path": "6. Creative Finance (Seller Finance / Subject-To / Hybrid) > Seller Financing Course Notes (Richard Taylor, filmed Jan 7, 2026) > Offer Structure Basics (payment + balloon)",
+            "score": 0.39935583
+          }
+        ]
+      },
+      "response_time_ms": 2183.5381984710693,
+      "assistant_message": "DSCR (Debt Service Coverage Ratio) is calculated as monthly rent \u00d7 0.75 \u00f7 PITI. Target DSCR \u2265 1.25 for most lenders. For properties $70k+, DSCR financing is typically available."
+    }
+  ]
+}

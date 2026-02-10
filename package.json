@@ -1,0 +1,23 @@
+{
+  "name": "hmhw-coach-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd apps/extension && npm install && cd ../.. && cd packages/shared && npm install && cd ../..",
+    "build:shared": "cd packages/shared && npm run build",
+    "build:extension": "cd apps/extension && npm run build",
+    "dev:extension": "cd apps/extension && npm run dev",
+    "backend": "cd apps/backend && .\\venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000",
+    "backend:setup": "cd apps/backend && python -m venv venv && .\\venv\\Scripts\\pip.exe install -r requirements.txt",
+    "backend:stop": "for /f \"tokens=5\" %a in ('netstat -ano ^| findstr :8000 ^| findstr LISTENING') do taskkill /F /PID %a",
+    "backend:health": "curl -s http://127.0.0.1:8000/health"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

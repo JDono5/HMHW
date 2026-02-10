@@ -1,0 +1,38 @@
+PASTE THIS INTO A NEW CHAT TO RESUME (HMHW Coach + Method Bible)
+
+Context:
+- We are building a Chrome MV3 side-panel extension “HMHW Coach MVP” + FastAPI backend (Python) on Windows.
+- Project layout: Python backend on C:\ drive; everything else (extension, repo) on F:\ drive.
+- Extension status: Sections 1–7 complete.
+  - S1: side panel foundation, settings, backend client, connection status, active URL.
+  - S2: Zillow listing detection + “Capture This Listing” CTA + deal list selection.
+  - S3: DOM extraction via scripting injection + structured deal fields + auto task generation.
+  - S4: IndexedDB persistence (deals + selected deal + delete).
+  - S5: IndexedDB image caching (thumbnails) + deal list thumbnails + recache.
+  - S6: FastAPI backend + OpenAI integration with strict structured JSON nextActions.
+  - S7: /vision endpoint + photo analysis UI + persistence.
+  - NextActions are executable in extension (set_stage, add/remove_task, draft_offer_email, call_agent_script, run_section8_rent_check, open_link, explain_step, etc.).
+  - Deal timeline/audit log + Resume panel implemented and persisted.
+
+Main goal now:
+- Make the AI “perfect HMHW / Richard-style” coach that can answer ANY wholesaling questions (Section 8, Fix & Flip, Seller Finance, Subject-To, Hybrid) and be course-accurate without sounding sketchy.
+- Build and maintain a single evolving “Method Bible” document from pasted course notes; keep updating same doc (not new downloads each time unless requested).
+
+Method Bible content already included:
+- Section 8 rules (rent thresholds, DSCR vs cash cutoff, tenant rules, target markets, verify sqft with county records, HQS/FMR).
+- Fix & Flip rules (ARV comping, rehab ranges, MAO formula, discount guidance).
+- Creative finance definitions (seller finance vs subject-to vs hybrid), calculator heuristics (0% start, 30y amort, 5–8y balloon).
+- Contracts overview (state forms, JV, partial payout, termination, addendum, LOI; never sign as Grandin Taylor).
+- Email templates (DSCR offer email, cash offer email).
+- BBC submission rules (#submit-deal-cash): submit on BBC pipeline; BBC won’t sign unless auto-contracts after Go Creative; accepted contract types; buyer+seller signatures; backup Salesmate form.
+- State rules + “not accepting” states list.
+- Negotiation assistance form + JV split guidance (and 60/40 default when no assistance).
+
+Next work ideas (not started yet):
+- Improve Zillow selectors to reliably capture beds/baths/sqft/agents/home facts across listing variants.
+- Add vector store / retrieval layer OR master doc approach for course-accuracy; decide best architecture.
+- Continue ingesting more HMHW/Discord/course notes into Method Bible.
+
+What I need from you in the new chat:
+- Help choose “master document only” vs “vector retrieval + doc” vs hybrid.
+- Keep updating Method Bible with new pasted course notes in a structured way.
